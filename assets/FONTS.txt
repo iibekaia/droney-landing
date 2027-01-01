@@ -1,0 +1,11 @@
+Fonts of the DRONEY website.
+
+lgv-big-noodle.ttf   LGV Big Noodle, titles. Served exactly as downloaded from https://typeface.ge/
+  James Arboghast / Sentinel Type, 2003. Georgian version: Lasha Giorgadze, engineering Mariam Merabishvili.
+  The licence in the file: free for any personal or commercial purpose, may be distributed free of charge;
+  derivative works need the original author's permission.
+
+noto-sans-georgian-400.woff2, noto-sans-georgian-600.woff2  Noto Sans Georgian, text.
+  Cut from the variable font at width 87.5, with only Latin and modern Georgian letters.
+  Copyright 2022 The Noto Project Authors (https://github.com/notofonts/georgian)
+  SIL Open Font License 1.1, full text in assets/OFL.txt and at https://openfontlicense.org
